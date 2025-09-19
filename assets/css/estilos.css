@@ -1,0 +1,422 @@
+@charset "UTF-8";
+/* Reset de CSS * /
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+*/
+html, body {
+  height: 100%;
+  margin: 0;
+  background-color: rgb(219, 219, 219); /*darkgray;*/
+  font-family: "Courier New";
+  /* El mixins.flex sustituye display: flex; y flex-direction: column;*/
+  display: flex;
+  flex-direction: column;
+  justify-content: none;
+  align-items: none;
+  text-align: none;
+  /*display: flex;
+  flex-direction: column;*/
+}
+
+main.flex-fill {
+  flex: 1; /* Ocupa todo el espacio disponible empujando el footer abajo */
+}
+
+/* Link */
+a {
+  text-decoration: none; /*Quita el subrayado*/
+  /*align-items:center;*/
+  color: rgb(0, 0, 0); /*white;*/
+  font-size: 22px; /* tamaño de letra */
+  margin-right: 10px; /* más separación */
+  font-family: Arial, sans-serif;
+}
+
+nav ul {
+  list-style-type: none; /* Quita las viñetas */
+}
+
+nav li {
+  /* El mixins.flex sustituye display: inline-block; y text-align: center;*/
+  display: inline-block;
+  flex-direction: none;
+  justify-content: none;
+  align-items: none;
+  text-align: center;
+  display: inline-block;
+  text-align: center; /*  Opcional: Centra el texto */
+  width: 100px; /*  Ejemplo de ancho */
+  margin: 0 20px; /* separa horizontalmente cada enlace */
+}
+
+h1 {
+  color: rgb(1, 1, 1); /*whitesmoke;*/
+  align-items: center;
+  font-size: 45px;
+}
+
+h2 {
+  color: rgb(0, 0, 0); /*white;*/
+  font-size: 30px; /* tamaño de letra */
+  font-weight: bold;
+}
+
+.contenido {
+  min-height: calc(100vh - 60px); /* Resta la altura del footer */
+  box-sizing: border-box;
+  padding-bottom: 20px; /* Espacio opcional antes del footer */
+}
+
+#bienvenido {
+  text-align: center;
+  color: rgb(0, 0, 0); /*white;*/
+  font-size: 35px; /* tamaño de letra */
+  font-weight: bold; /* Texto en negrita */
+}
+
+#bienvenido_2 {
+  text-align: center;
+  color: rgb(0, 0, 0); /*white;*/
+  font-size: 30px; /* tamaño de letra */
+  font-weight: bold; /* Texto en negrita */
+}
+
+.contenedor {
+  height: 100%;
+  position: relative;
+}
+
+.contenedor img {
+  position: relative;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%, 40%); /*Linea, Columna*/
+  width: 35%;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/*********/
+/* INDEX */
+/*********/
+.carousel-item img {
+  width: 100%;
+  height: 400px; /* Altura fija para todas las imágenes */
+  object-fit: cover; /* Corta o ajusta la imagen sin deformar */
+  border: 5px solid rgb(156, 243, 243); /*rgb(0, 255, 255);*/ /* Marco de color cian */
+  border-radius: 7px; /* Esquinas redondeadas opcional */
+}
+
+.carousel {
+  max-width: 800px; /* 800px */
+  margin: auto;
+}
+
+.carrusel_animacion {
+  width: 100%;
+  max-width: 600px; /* límite en pantallas grandes */
+  aspect-ratio: 4/3; /*16/9*/ /* mantiene proporción */
+  height: 400px;
+  margin: 40px auto;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+.carrusel_animacion-inner {
+  display: flex;
+  width: 500%; /* 4 imágenes en fila */
+  height: 100%;
+  animation: slide 24s infinite;
+}
+
+.carrusel_animacion-inner img {
+  width: 20%; /* cada imagen ocupa 1/4 del contenedor */
+  height: 100%;
+  object-fit: cover; /* La imagen se escala para cubrir todo el contenedor (puede recortar partes) */
+}
+
+@keyframes slide { /* keyframes permite realizar animaciones */
+  0% {
+    transform: translateX(0%);
+  } /* translateX() sirve para mover un elemento horizontalmente dentro de un contenedor, usando la propiedad transform */
+  16% {
+    transform: translateX(0%);
+  } /* Imagen 1 */
+  20% {
+    transform: translateX(-20%);
+  } /* -20% mueve hacia la izquierda un 20% de su propio ancho total */
+  36% {
+    transform: translateX(-20%);
+  } /* Imagen 2 */
+  40% {
+    transform: translateX(-40%);
+  } /* -40% mueve hacia la izquierda un 40% de su propio ancho total */
+  56% {
+    transform: translateX(-40%);
+  } /* Imagen 3 */
+  60% {
+    transform: translateX(-60%);
+  } /* -60% mueve hacia la izquierda un 60% de su propio ancho total */
+  76% {
+    transform: translateX(-60%);
+  } /* Imagen 4 */
+  80% {
+    transform: translateX(-80%);
+  } /* -80% mueve hacia la izquierda un 80% de su propio ancho total */
+  96% {
+    transform: translateX(-80%);
+  } /* Imagen 5 */
+  100% {
+    transform: translateX(0%);
+  } /* Vuelve a Imagen 1 */
+}
+/* Barra de menu */
+.navbar {
+  background-color: rgb(50, 50, 50); /*#333;*/
+  background: linear-gradient(to top, rgb(219, 219, 219), rgb(50, 50, 50), rgb(0, 0, 0));
+}
+
+.navbar .nav-link {
+  color: rgb(245, 245, 245); /*whitesmoke;*/
+  font-family: "Courier New";
+}
+
+/* Barra de menu cuando se pasa el mouse */
+.navbar .nav-link:hover {
+  color: rgb(156, 243, 243) !important; /*aqua !important;*/
+}
+
+.navbar-brand {
+  color: rgb(255, 255, 255); /*white;*/
+}
+
+/*
+.navbar-toggler-icon {
+    filter: invert(34%) sepia(94%) saturate(7472%) hue-rotate(358deg) brightness(97%) contrast(116%);
+}
+*/
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgb(0, 255, 255)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.logo {
+  font-size: 30px;
+}
+
+.activo {
+  color: rgb(127, 255, 212) !important; /* aquamarine */ /*El important es para que Bootstrap no lo pise*/
+}
+
+/* Con el # invoco al id */
+#menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 75%;
+  height: 60px;
+  background: rgb(50, 50, 50); /*#333;*/
+  line-height: 40px; /* centra verticalmente texto */
+}
+
+/***
+.menu_hamburguesa {
+    display: none;
+}
+***/
+/************/
+/* CONTACTO */
+/************/
+form {
+  max-width: 700px;
+  margin: 50px auto; /* 50px de margen arriba y abajo, centrado horizontalmente */
+  background-color: rgb(219, 219, 219); /*darkgray;*/
+  font-weight: bold; /* Texto en negrita */
+}
+
+#boton_enviar {
+  border: none;
+  padding: 10px 30px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px;
+  cursor: pointer;
+  background: linear-gradient(to top, rgb(0, 0, 0), rgb(219, 219, 219), rgb(0, 0, 0));
+  /*background-color: #3498db;*/ /* color inicial */
+  color: rgb(127, 255, 212);
+  transition: background-color 0.3s; /* animación suave */
+}
+
+#boton_enviar:hover {
+  background: linear-gradient(45deg, rgb(219, 219, 219), rgb(0, 0, 0));
+}
+
+/****************/
+/* HABITACIONES */
+/****************/
+.card-header {
+  background-color: rgb(180, 180, 180); /*rgb(180, 180, 180);*/
+  color: rgb(0, 0, 0); /* black; */
+  font-weight: bold !important;
+}
+
+.card .card-header {
+  font-weight: bold !important;
+}
+
+.card:hover {
+  transform: translateY(-10px); /* Se eleva y crece */
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2); /* Efecto de sombra */
+}
+
+.card-header-habitaciones {
+  font-weight: bold !important; /* Negrita forzada */
+}
+
+.card-habitaciones:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+}
+
+/************/
+/* NOSOTROS */
+/************/
+.contenedor_nosotros {
+  overflow: hidden; /* Para contener los floats */
+}
+
+.texto_nosotros {
+  float: left;
+  width: 50%; /* mitad izquierda */
+  color: rgb(2, 2, 2); /*white;*/
+  font-size: 16px; /* tamaño de letra */
+}
+
+.img_nosotros {
+  float: right;
+  width: 50%; /* mitad derecha */
+}
+
+.img_nosotros img {
+  max-width: 100%;
+  height: auto;
+}
+
+.contenido_nosotros {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* Columna de texto */
+.texto_nosotros {
+  width: 100%; /* ocupa todo en pantallas pequeñas */
+  margin-bottom: 1.5rem;
+}
+
+/* Columna de imágenes */
+.img_nosotros {
+  width: 100%;
+  gap: 2rem; /* espacio entre imágenes */
+  /* El mixins.flex sustituye display: flex; y flex-direction: column;*/
+  display: flex;
+  flex-direction: column;
+  justify-content: none;
+  align-items: none;
+  text-align: none;
+  /*    display: flex;
+  flex-direction: column;*/
+}
+
+/* Imágenes */
+.img_nosotros img {
+  width: 100%;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/*****************************/
+/* Resoluciones de pantallas */
+/*****************************/
+/* Vista para pantallas medianas y grandes */
+/* En HTML nosotros permite dividir la vista en izquierda Texto y derecha Imagen */
+@media (min-width: 768px) {
+  .texto_nosotros {
+    width: 50%; /* mitad del espacio */
+    margin-bottom: 0;
+    padding-right: 2rem;
+  }
+  .img_nosotros {
+    width: 50%; /* mitad del espacio */
+    padding-left: 2rem;
+  }
+}
+/***
+@media (max-width:991px) {
+    .menu_hamburguesa {
+        display: block;
+    }
+
+    .header nav {
+        display:none;
+    }
+}
+***/
+/*************/
+/* SERVICIOS */
+/*************/
+/* Negrita y color del título */
+.card-title {
+  font-weight: bold !important; /* Negrita forzada */
+  color: rgb(51, 51, 51); /*#333;*/
+}
+
+/* Efecto hover */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px); /* Se eleva y crece */
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2); /* Efecto de sombra */
+}
+
+/* Todas las imágenes con misma altura */
+.card-img-top {
+  height: 200px; /* Una de las imagenes es mas chica quee las demas, con esto quedan a la misma altura */
+  object-fit: cover; /* Recorte sin deformar */
+  border-radius: 0.5rem 0.5rem 0 0;
+}
+
+/* Texto centrado */
+.card-body {
+  text-align: center;
+}
+
+/**********/
+/* FOOTER */
+/**********/
+footer {
+  bottom: 0;
+  width: 100%;
+  height: 50px;
+  /*background: map.get(maps.$colores, color-fondo-footer);*/ /*#333;*/
+  background: linear-gradient(to bottom, rgb(219, 219, 219), rgb(50, 50, 50), rgb(0, 0, 0));
+  color: rgb(255, 255, 255); /*white;*/
+  text-align: center;
+  line-height: 50px; /* Centra verticalmente el texto */
+}
+
+/*# sourceMappingURL=estilos.css.map */

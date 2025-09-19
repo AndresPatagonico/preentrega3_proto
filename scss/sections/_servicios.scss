@@ -1,0 +1,33 @@
+@use 'sass:map';
+@use '../utilities/maps';
+
+/*************/
+/* SERVICIOS */
+/*************/
+/* Negrita y color del título */
+.card-title {
+    font-weight: bold !important; /* Negrita forzada */
+    color: map.get(maps.$colores, color-fondo-footer); /*#333;*/
+}
+
+/* Efecto hover */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);    /* Se eleva y crece */
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);   /* Efecto de sombra */
+}
+
+/* Todas las imágenes con misma altura */
+.card-img-top {
+    height: 200px;       /* Una de las imagenes es mas chica quee las demas, con esto quedan a la misma altura */
+    object-fit: cover;   /* Recorte sin deformar */
+    border-radius: 0.5rem 0.5rem 0 0;
+}
+
+/* Texto centrado */
+.card-body {
+    text-align: center;
+}

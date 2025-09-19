@@ -1,0 +1,90 @@
+@use 'sass:map';
+@use '../utilities/maps';
+@use '../utilities/mixins';
+
+/************/
+/* NOSOTROS */
+/************/
+.contenedor_nosotros {
+    overflow: hidden; /* Para contener los floats */
+}
+
+.texto_nosotros {
+    float: left;
+    width: 50%;     /* mitad izquierda */
+    color: map.get(maps.$colores, color-letra-nosotros);/*white;*/
+    font-size: 16px;/* tamaño de letra */
+}
+
+.img_nosotros {
+    float: right;
+    width: 50%;     /* mitad derecha */
+}
+
+.img_nosotros img {
+    max-width: 100%;
+    height: auto;
+}
+
+.contenido_nosotros {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Columna de texto */
+.texto_nosotros {
+    width: 100%; /* ocupa todo en pantallas pequeñas */
+    margin-bottom: 1.5rem;
+}
+
+/* Columna de imágenes */
+.img_nosotros {
+    width: 100%;
+    gap: 2rem; /* espacio entre imágenes */
+    /* El mixins.flex sustituye display: flex; y flex-direction: column;*/
+    @include mixins.flex(flex,column,none,none,none);
+    /*    display: flex;
+    flex-direction: column;*/
+}
+
+/* Imágenes */
+.img_nosotros img {
+    width: 100%;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/*****************************/
+/* Resoluciones de pantallas */
+/*****************************/
+/* Vista para pantallas medianas y grandes */
+/* En HTML nosotros permite dividir la vista en izquierda Texto y derecha Imagen */
+@media (min-width: 768px) {
+    .texto_nosotros {
+        width: 50%; /* mitad del espacio */
+        margin-bottom: 0;
+        padding-right: 2rem;
+    }
+    .img_nosotros {
+        width: 50%; /* mitad del espacio */
+        padding-left: 2rem;
+    }
+}
+
+/***
+@media (max-width:991px) {
+    .menu_hamburguesa {
+        display: block;
+    }
+
+    .header nav {
+        display:none;
+    }
+}
+***/

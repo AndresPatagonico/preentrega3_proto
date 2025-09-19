@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--Fontawesome-->
+    <!-- https://fontawesome.com/ -->
+    <!-- Para el menu Whooper Extreme -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/estilos.css">
+    <title>Inicio | myHotel</title>
+</head>
+<body>
+    <header>
+        <!-- Nav Seccion de navegacion -->
+        <div class="container-fluid"> <!-- ocupa siempre el 100% del ancho disponible sin importar el tamaño de la pantalla. -->
+            <div class="row">
+                <div class="col-12">
+                    <nav class="navbar navbar-expand-lg ">
+                        <div class="container-fluid">
+                            <a class="navbar-brand" href="index.html"><p class="logo"> myHotel</p></a>
+                            <!--div class="menu_hamburguesa">
+                                <i class="fa-solid fa-bars" style="color: rgb(0, 255, 255);"></i>
+                            </div-->
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+                                <ul class="navbar-nav mb-2 mb-lg-0">
+                                    <li class="nav-item">
+                                        <a class="nav-link active activo" aria-current="page" href="index.html">Inicio</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="pages/nosotros.html">Nosotros</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="pages/habitaciones.html">Habitaciones</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="pages/servicios.html">Servicios</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="pages/contacto.html">Contacto</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+        <!-- main = Contenido principal-->
+    <main>
+        <div class="contenido">
+            <p id="bienvenido">Bienvenidos a myHotel</p>
+            <p id="bienvenido_2">Relax, descanso, entretenimiento y mucho más </p>
+            <div class="container mt-5">
+                <div id="miCarrusel" class="carousel slide" data-bs-ride="carousel">
+                
+                    <!-- Indicadores -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#miCarrusel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Aereo"></button>
+                        <button type="button" data-bs-target="#miCarrusel" data-bs-slide-to="1" aria-label="Piscina nocturna"></button>
+                        <button type="button" data-bs-target="#miCarrusel" data-bs-slide-to="2" aria-label="Aereo"></button>
+                        <button type="button" data-bs-target="#miCarrusel" data-bs-slide-to="3" aria-label="Aereo"></button>
+                    </div>
+
+                    <!-- Imágenes -->
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="assets/img/carrusel_bs/hotel_vista_aerea.jpg" class="d-block w-100 img-fluid" alt="Aereo">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/img/carrusel_bs/hotel_piscina_noche.jpg" class="d-block w-100 img-fluid" alt="Piscina nocturna">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/img/carrusel_bs/hotel_vista_aerea_2.jpg" class="d-block w-100 img-fluid" alt="Aereo">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/img/carrusel_bs/hotel_vista_aerea_3.jpg" class="d-block w-100 img-fluid" alt="Aereo">
+                        </div>
+                    </div>
+
+                    <!-- Controles -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#miCarrusel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#miCarrusel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Siguiente</span>
+                    </button>
+                </div>
+            </div>
+            <div class="carrusel_animacion">
+                <div class="carrusel_animacion-inner">
+                    <img src="assets/img/carrusel/Glaciar_Martial_aereo.jpg" alt="Glaciar Martial aereo">
+                    <img src="assets/img/carrusel/Lago_Escondido.jpg" alt="Lago Escondido">
+                    <img src="assets/img/carrusel/Lago_Fagnano.jpg" alt="Lago Fagnano">
+                    <img src="assets/img/carrusel/Glaciar_Martial.jpg" alt="Glaciar Martial">
+                    <img src="assets/img/carrusel/Glaciar_Martial_2.jpg" alt="Glaciar Martial 2">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p><h3> myHotel - 2025 v.3.0.0 | Andres Proto</h3></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>
+<!--
+1. Codigo ordenado, tabulado, comentado. OK
+2. Enlaces (no rotos). OK
+3. 5 vistas textos, 5 vistas moviles. -.-
+4. Orden de archivos. OK
+-->

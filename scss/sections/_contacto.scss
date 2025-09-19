@@ -1,0 +1,28 @@
+@use 'sass:map';
+@use '../utilities/maps';
+
+/************/
+/* CONTACTO */
+/************/
+form {
+    max-width: 700px;
+    margin: 50px auto; /* 50px de margen arriba y abajo, centrado horizontalmente */
+    background-color: map.get(maps.$colores, color-fondo); /*darkgray;*/
+    font-weight: bold; /* Texto en negrita */
+}
+
+#boton_enviar{
+    border:none;
+    padding: 10px 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px;
+    cursor: pointer;
+    background: linear-gradient(to top, map.get(maps.$colores,color-fondo-boton-enviar), map.get(maps.$colores,color-fondo),map.get(maps.$colores,color-fondo-boton-enviar));
+    /*background-color: #3498db;*/ /* color inicial */
+    color: map.get(maps.$colores, color-letra-cabecera-puntero);
+    transition: background-color 0.3s; /* animación suave */
+}
+
+#boton_enviar:hover {
+    background: linear-gradient(45deg, map.get(maps.$colores,color-fondo), map.get(maps.$colores,color-fondo-boton-enviar));
+}

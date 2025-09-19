@@ -1,0 +1,7 @@
+@mixin flex($d, $fd, $jc, $ai, $ta){
+    display: $d;
+    flex-direction: $fd;
+    justify-content: $jc;
+    align-items: $ai;
+    text-align: $ta;
+}

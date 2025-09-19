@@ -1,0 +1,30 @@
+@use 'sass:map';
+@use '../utilities/maps';
+
+/****************/
+/* HABITACIONES */
+/****************/
+.card-header {
+    background-color: map.get(maps.$colores,color-fondo-card-habitaciones); /*rgb(180, 180, 180);*/
+    color: map.get(maps.$colores,color-letra-card-cabecera); /* black; */
+    font-weight: bold !important;
+}
+
+.card .card-header {
+    font-weight: bold !important;
+}
+
+.card:hover {
+    transform: translateY(-10px);                /* Se eleva y crece */
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);   /* Efecto de sombra */
+}
+
+.card-header-habitaciones{
+    font-weight: bold !important; /* Negrita forzada */
+}
+
+.card-habitaciones:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}

@@ -1,0 +1,160 @@
+@use 'variables';
+@use '../utilities/mixins';
+
+/* Reset de CSS * /
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+*/
+
+html, body {
+    height: 100%;
+    margin: 0;
+
+    background-color: variables.$color-fondo; /*darkgray;*/
+    font-family:'Courier New';
+
+    /* El mixins.flex sustituye display: flex; y flex-direction: column;*/
+    @include mixins.flex(flex,column,none,none,none);
+    /*display: flex;
+    flex-direction: column;*/
+}
+
+main.flex-fill {
+    flex: 1; /* Ocupa todo el espacio disponible empujando el footer abajo */
+}
+
+
+/* Link */
+a {
+    text-decoration: none;  /*Quita el subrayado*/
+    /*align-items:center;*/
+    color: variables.$color-titulo; /*white;*/
+    font-size: 22px; /* tamaño de letra */
+    margin-right: 10px; /* más separación */
+    font-family: Arial, sans-serif;
+}
+
+nav ul {
+  list-style-type: none; /* Quita las viñetas */
+}
+
+nav li {
+    /* El mixins.flex sustituye display: inline-block; y text-align: center;*/
+    @include mixins.flex(inline-block,none,none,none,center);
+    display: inline-block;
+    text-align: center; /*  Opcional: Centra el texto */
+    width: 100px; /*  Ejemplo de ancho */
+    margin: 0 20px; /* separa horizontalmente cada enlace */
+}
+
+h1 {
+    color:variables.$color-subtitulo; /*whitesmoke;*/
+    align-items:center;
+    font-size: 45px
+}
+
+h2 {
+    color: variables.$color-titulo; /*white;*/
+    font-size: 30px; /* tamaño de letra */
+    font-weight: bold;
+}
+
+.contenido {
+    min-height: calc(100vh - 60px); /* Resta la altura del footer */
+    box-sizing: border-box;
+    padding-bottom: 20px; /* Espacio opcional antes del footer */
+}
+#bienvenido {
+    text-align: center;
+    color: variables.$color-titulo; /*white;*/
+    font-size: 35px; /* tamaño de letra */
+    font-weight: bold; /* Texto en negrita */
+}
+#bienvenido_2 {
+    text-align: center;
+    color: variables.$color-titulo; /*white;*/
+    font-size: 30px; /* tamaño de letra */
+    font-weight: bold; /* Texto en negrita */
+}
+
+.contenedor {
+    height: 100%;
+    position: relative;
+}
+
+.contenedor img {
+    position: relative;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, 40%);    /*Linea, Columna*/
+    width: 35%;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+/*********/
+/* INDEX */
+/*********/
+.carousel-item img {
+    width: 100%;
+    height: 400px;       /* Altura fija para todas las imágenes */
+    object-fit: cover;   /* Corta o ajusta la imagen sin deformar */
+    border: 5px solid variables.$color-secundario; /*rgb(0, 255, 255);*/ /* Marco de color cian */
+    border-radius: 7px; /* Esquinas redondeadas opcional */
+}
+
+.carousel {
+    max-width: 800px; /* 800px */
+    margin: auto;
+}
+
+.carrusel_animacion {
+    width: 100%;
+    max-width: 600px;   /* límite en pantallas grandes */
+    aspect-ratio: 4/3; /*16/9*/ /* mantiene proporción */
+    height: 400px;
+    margin: 40px auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    position: relative;
+}
+
+.carrusel_animacion-inner {
+    display: flex;
+    width: 500%; /* 4 imágenes en fila */
+    height: 100%;
+    animation: slide 24s infinite;
+}
+
+.carrusel_animacion-inner img {
+    width: 20%;   /* cada imagen ocupa 1/4 del contenedor */
+    height: 100%;
+    object-fit: cover; /* La imagen se escala para cubrir todo el contenedor (puede recortar partes) */
+}
+
+@keyframes slide {	/* keyframes permite realizar animaciones */
+    0%   { transform: translateX(0%); }	    /* translateX() sirve para mover un elemento horizontalmente dentro de un contenedor, usando la propiedad transform */
+    16%  { transform: translateX(0%); }     /* Imagen 1 */
+    
+    20%  { transform: translateX(-20%); }	/* -20% mueve hacia la izquierda un 20% de su propio ancho total */
+    36%  { transform: translateX(-20%); }   /* Imagen 2 */
+    
+    40%  { transform: translateX(-40%); }	/* -40% mueve hacia la izquierda un 40% de su propio ancho total */
+    56%  { transform: translateX(-40%); }   /* Imagen 3 */
+    
+    60%  { transform: translateX(-60%); }	/* -60% mueve hacia la izquierda un 60% de su propio ancho total */
+    76%  { transform: translateX(-60%); }   /* Imagen 4 */
+
+    80%  { transform: translateX(-80%); }   /* -80% mueve hacia la izquierda un 80% de su propio ancho total */
+    96%  { transform: translateX(-80%); }  /* Imagen 5 */
+
+    100% { transform: translateX(0%); }     /* Vuelve a Imagen 1 */
+}

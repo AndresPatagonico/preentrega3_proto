@@ -1,0 +1,17 @@
+@use 'sass:map';
+@use '../utilities/maps';
+
+/**********/
+/* FOOTER */
+/**********/
+
+footer {
+    bottom: 0;
+    width: 100%;
+    height: 50px;
+    /*background: map.get(maps.$colores, color-fondo-footer);*/ /*#333;*/
+    background: linear-gradient(to bottom, map.get(maps.$colores, color-fondo), map.get(maps.$colores, color-fondo-cabecera), rgb(0,0,0));
+    color: map.get(maps.$colores, color-letra-footer); /*white;*/
+    text-align: center;
+    line-height: 50px; /* Centra verticalmente el texto */
+}

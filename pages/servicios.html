@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/estilos.css">
+    <title>Servicios | myHotel</title>
+</head>
+<body>
+    <header>
+        <!-- Nav Seccion de navegacion -->
+        <div class="container-fluid"> <!-- ocupa siempre el 100% del ancho disponible sin importar el tamaño de la pantalla. -->
+            <div class="row">
+                <div class="col-12">
+                    <nav class="navbar navbar-expand-lg ">
+                        <div class="container-fluid">
+                            <a class="navbar-brand" href="../index.html"><p class="logo"> myHotel | Servicios</p></a>
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+                                <ul class="navbar-nav mb-2 mb-lg-0">
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="../index.html">Inicio</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="../pages/nosotros.html">Nosotros</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link " href="../pages/habitaciones.html">Habitaciones</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link active activo" aria-current="page" href="../pages/servicios.html">Servicios</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link " href="../pages/contacto.html">Contacto</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-fill">                            <!-- la clase .flex-fill hace que un elemento ocupe todo el espacio disponible dentro de un contenedor con display: flex -->
+        <div class="container my-4">                    <!-- my-4 => m=margin | y=eje vertical | 4=tamaño -->
+            <h2 class="text-center mb-4">Servicios</h2> <!-- mb-4 => m=margin | b=bottom (pie) | 4=tamaño -->
+            <div class="row g-4">                       <!-- row g-4 => row=linea | g=espaciado entre columnas y filas | 4=Tamaño -->
+
+                <!-- col-12     = Para pantallas muy pequeñas (extra small, <576px), la columna ocupa 12 de 12 columnas → 100% de ancho. -->
+                <!-- col-sm-6   = Para pantallas pequeñas (small, ≥576px), la columna ocupa 6 de 12 columnas → 50% de ancho. -->
+                <!-- col-lg-3   = Para pantallas grandes (large, ≥992px), la columna ocupa 3 de 12 columnas → 25% de ancho. -->
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card h-100 text-center">    <!-- h=height (altura) -->
+                        <img src="../assets/img/servicios/piscina_climatizada.jpg" class="card-img-top img-fluid" alt="piscina climatizada">
+                        <div class="card-body">
+                            <h5 class="card-title">Piscina Climatizada</h5>
+                            <p class="card-text">Piscina climatizada todo el año, lúdica para mayores de 15 años.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card h-100 text-center">
+                        <img src="../assets/img/servicios/piscina.jpg" class="card-img-top img-fluid" alt="piscina">
+                        <div class="card-body">
+                            <h5 class="card-title">Piscina Infinita</h5>
+                            <p class="card-text">Piscina infinita todo el año.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card h-100 text-center">
+                        <img src="../assets/img/servicios/gym.jpg" class="card-img-top img-fluid" alt="gimnasio">
+                        <div class="card-body">
+                            <h5 class="card-title">Gimnasio</h5>
+                            <p class="card-text">Gimnasio con máquinas de última generación.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card h-100 text-center">
+                        <img src="../assets/img/servicios/spa.jpg" class="card-img-top img-fluid" alt="spa">
+                        <div class="card-body">
+                            <h5 class="card-title">SPA</h5>
+                            <p class="card-text">Spa para que te relajes, masajes, piedras calientes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p><h3> myHotel - 2025 v.3.0.0 | Andres Proto</h3></p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

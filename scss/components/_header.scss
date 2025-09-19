@@ -1,0 +1,53 @@
+@use '../base/variables';
+
+/* Barra de menu */
+.navbar {
+    background-color:variables.$color-fondo-cabecera;/*#333;*/
+    background: linear-gradient(to top, variables.$color-fondo, variables.$color-fondo-cabecera, rgb(0,0,0));
+}
+
+.navbar .nav-link {
+    color: variables.$color-letra-cabecera;/*whitesmoke;*/
+    font-family:'Courier New'
+}
+/* Barra de menu cuando se pasa el mouse */
+.navbar .nav-link:hover {
+    color:variables.$color-secundario !important;/*aqua !important;*/
+}
+
+.navbar-brand {
+    color:variables.$color-letra-logo; /*white;*/
+}
+/*
+.navbar-toggler-icon {
+    filter: invert(34%) sepia(94%) saturate(7472%) hue-rotate(358deg) brightness(97%) contrast(116%);
+}
+*/
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgb(0, 255, 255)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.logo {
+    font-size: 30px;
+}
+
+.activo{
+    color:variables.$color-letra-cabecera-puntero !important; /* aquamarine */ /*El important es para que Bootstrap no lo pise*/
+}
+
+/* Con el # invoco al id */
+#menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 75%;
+    height: 60px;
+    background: variables.$color-fondo-cabecera;/*#333;*/
+    line-height: 40px; /* centra verticalmente texto */
+}
+
+/***
+.menu_hamburguesa {
+    display: none;
+}
+***/
